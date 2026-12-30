@@ -1,0 +1,9 @@
+# Environment of the original experiments (AUC and F1 results in Tables 6-11 and 14-21 and the
+# AUC/F1 tests in Table 26). Python 3.13.9 on Windows 11 (Intel Core Ultra 9 185H, 32 GB RAM).
+numpy==2.1.2
+scikit-learn==1.5.2
+imbalanced-learn==0.13.0
+xgboost==2.1.1
+deap==1.4.3
+pandas
+scipy

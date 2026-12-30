@@ -1,0 +1,16 @@
+# Environment in which the supplementary re-execution code (supplementary_reexecution/) was verified:
+# re-running the baseline and all single and ensemble feature- and instance-selection configurations,
+# including every GA-based configuration, on colon and DLBCL reproduced all 144 reported
+# classifier-level AUC, F1 and recall values exactly (see supplementary_reexecution/verification/).
+# Python 3.13.18. The original re-execution run (October 2026) used Python 3.13, scikit-learn 1.9.1,
+# imbalanced-learn 0.14.2 and XGBoost 3.4.1; its Python patch release and NumPy version were not recorded.
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+sklearn-compat==0.1.7
+xgboost==3.4.1
+pandas==3.0.5
+joblib==1.6.0
+threadpoolctl==3.7.0
+openpyxl==3.1.5
